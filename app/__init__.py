@@ -1,0 +1,1 @@
+"""people-study-fastapi-api"""
